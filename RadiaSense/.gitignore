@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset images
+data/images/
+
+# Model weights
+*.pth
+*.pt
+*.h5
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
